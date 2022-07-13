@@ -1,2 +1,6 @@
 = Documentation checklist
 :toc:
+
+See also:
+
+ * the corresponding https://github.com/saveourtool/save-cloud/wiki/Documentation-checklist[checklist] for `save-cloud`.
