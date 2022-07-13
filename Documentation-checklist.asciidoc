@@ -7,4 +7,4 @@ See also:
 
 == `README` for `save-plugins/warn-plugin`
 
- * [ ] Please proofread and expand link:../../blob/main/save-plugins/warn-plugin/README.md[`save-plugins/warn-plugin/README.md`].
+ * [ ] Please proofread and expand link:../blob/main/save-plugins/warn-plugin/README.md[`save-plugins/warn-plugin/README.md`].
