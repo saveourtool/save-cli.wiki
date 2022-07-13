@@ -4,3 +4,7 @@
 See also:
 
  * the corresponding https://github.com/saveourtool/save-cloud/wiki/Documentation-checklist[checklist] for `save-cloud`.
+
+== `save-plugins/warn-plugin/README`
+
+ * [ ] Please proofread and expand link:../../blob/main/save-plugins/warn-plugin/README.md[`save-plugins/warn-plugin/README.md`].
